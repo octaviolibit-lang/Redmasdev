@@ -1222,3 +1222,17 @@ button:focus-visible {
         transform: none;
     }
 }
+/* Boton flotante de Instagram */
+
+.flotante-instagram {
+    width: 44px;
+    height: 44px;
+    background-color: var(--blanco);
+    color: var(--rojo);
+    border: 1px solid var(--rojo);
+}
+
+.flotante-instagram:hover {
+    background-color: var(--rojo);
+    color: var(--blanco);
+}
